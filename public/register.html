@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - JWT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 h-screen flex items-center justify-center">
+    <div class="bg-white p-8 rounded-xl shadow-2xl w-full max-w-md">
+        <h1 class="text-3xl font-extrabold mb-2 text-gray-800 text-center">Crear Cuenta</h1>
+        <p class="text-gray-500 text-center mb-8">Regístrate para obtener tu token</p>
+        
+        <form id="registerForm" class="space-y-5">
+            <div>
+                <label class="block text-sm font-semibold text-gray-700">Nombre de Usuario</label>
+                <input type="text" name="username" required 
+                    class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold text-gray-700">Contraseña</label>
+                <input type="password" name="password" required 
+                    class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+            </div>
+            <button type="submit" 
+                class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition duration-300 shadow-lg">
+                Registrarse Ahora
+            </button>
+        </form>
+        <p class="mt-6 text-center text-sm text-gray-600">
+            ¿Ya eres miembro? <a href="login.html" class="text-blue-600 font-bold hover:underline">Inicia sesión</a>
+        </p>
+    </div>
+    <script src="client.js"></script>
+</body>
+</html>
