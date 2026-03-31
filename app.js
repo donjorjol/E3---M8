@@ -4,6 +4,8 @@ const bcrypt = require('bcryptjs');
 const path = require('path');
 
 const app = express();
+app.use(express.json()); // Para entender JSON (Thunder Client)
+app.use(express.urlencoded({ extended: true })); // Para entender formularios HTML
 const PORT = 3000;
 const SECRET_KEY = 'tuClaveSecretaSuperSegura123';
 
